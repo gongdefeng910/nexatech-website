@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - NexaTech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">&#9670;</span> NexaTech
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="products.html">产品</a></li>
+        <li><a href="contact.html" class="active">联系我们</a></li>
+        <li><a href="contact.html" class="btn btn-nav">免费试用</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 页面头 -->
+  <section class="page-header">
+    <h1>联系我们</h1>
+    <p>留下您的信息，我们的顾问将尽快与您取得联系</p>
+  </section>
+
+  <!-- 联系内容 -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- 左侧信息 -->
+        <div class="contact-info">
+          <h2>期待与您合作</h2>
+          <p>无论您是想了解产品详情、获取报价，还是需要技术支持，我们专业的团队都将竭诚为您服务。填写右侧表单，我们将在 24 小时内与您联系。</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">&#9742;</div>
+              <div>
+                <h4>电话咨询</h4>
+                <p>400-888-0000（工作日 9:00-18:00）</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">&#9993;</div>
+              <div>
+                <h4>邮箱</h4>
+                <p>contact@nexatech.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">&#9873;</div>
+              <div>
+                <h4>地址</h4>
+                <p>北京市海淀区中关村科技园 A 座 15 层</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧表单 -->
+        <div class="contact-form-wrapper">
+          <h3>填写留资信息</h3>
+          <p class="form-desc">带 <span style="color:#ef4444">*</span> 为必填项</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">姓名 <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">电话 <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="请输入您的联系电话" required>
+            </div>
+
+            <div class="form-group">
+              <label for="company">公司名称 <span class="required">*</span></label>
+              <input type="text" id="company" name="company" placeholder="请输入您的公司名称" required>
+            </div>
+
+            <div class="form-group">
+              <label for="product">感兴趣的产品</label>
+              <select id="product" name="product">
+                <option value="">请选择</option>
+                <option value="NexaCRM">NexaCRM - 客户关系管理</option>
+                <option value="NexaFlow">NexaFlow - 流程自动化</option>
+                <option value="NexaBI">NexaBI - 数据分析</option>
+                <option value="NexaChat">NexaChat - 智能客服</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">补充说明</label>
+              <textarea id="message" name="message" placeholder="请简要描述您的需求（选填）"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">提交信息</button>
+
+            <div class="form-message" id="formMessage"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo"><span class="logo-icon">&#9670;</span> NexaTech</span>
+        <p>智能科技，驱动未来</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>产品</h4>
+          <a href="products.html">NexaCRM</a>
+          <a href="products.html">NexaFlow</a>
+          <a href="products.html">NexaBI</a>
+        </div>
+        <div class="footer-col">
+          <h4>公司</h4>
+          <a href="index.html">关于我们</a>
+          <a href="contact.html">联系我们</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NexaTech. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
